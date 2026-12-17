@@ -1,0 +1,20 @@
+[project]
+name = "earthquake-monitoring"
+version = "0.1.0"
+description = "Global Earthquake Monitoring with Streamlit and Neon"
+readme = "README.md"
+authors = [
+    { name = "Irfan Yudhistira", email = "fanyudhislearn@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2,<3",
+    "plotly>=6,<7",
+    "psycopg2-binary>=2.9.10,<3",
+    "sqlalchemy>=2.0,<3",
+    "streamlit>=1.52,<2",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
